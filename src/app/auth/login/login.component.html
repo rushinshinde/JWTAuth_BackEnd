@@ -1,0 +1,12 @@
+<div class="center">
+    <form [formGroup]="form" (ngSubmit)="submit()" class="card">
+      <h3>Login</h3>
+      <label>Username</label>
+      <input formControlName="username" />
+      <label>Password</label>
+      <input type="password" formControlName="password" />
+      <div *ngIf="error" class="error">{{error}}</div>
+      <button type="submit" [disabled]="loading">Login</button>
+    </form>
+  </div>
+  
